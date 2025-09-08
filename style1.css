@@ -1,0 +1,209 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 80vw;
+    margin: auto;
+    padding: 20px;
+}
+
+nav img {
+    width: 150px;
+}
+
+.nav-button {
+    display: flex;
+    gap: 15px;
+}
+
+/* HERO */
+.main {
+    background: url(asset/img/bg/bg.jpg) no-repeat center center/cover;
+    position: relative;
+    min-height: 70vh;
+}
+
+.main .box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: black;
+    opacity: 0.64;
+}
+
+.hero {
+    position: relative;
+    z-index: 5;
+    min-height: calc(70vh - 110px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.hero span:nth-child(1),
+.hero span:nth-child(2) {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero span:nth-child(3) {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.hero span:nth-child(4) {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.hero-button {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.main input,
+.email input {
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* SECTIONS */
+.first {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    max-width: 80vw;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.first div {
+    flex: 1;
+}
+
+.secimg {
+    position: relative;
+}
+
+.secimg img,
+.secimg video {
+    max-width: 100%;
+    height: auto;
+}
+
+.secimg video {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    width: 80%;
+}
+
+/* FAQ */
+.faqbox {
+    max-width: 80vw;
+    margin: 10px auto;
+    padding: 20px;
+    font-size: 20px;
+    background: rgb(46, 44, 44);
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* ===================== */
+/* RESPONSIVE QUERIES    */
+/* ===================== */
+
+@media (max-width: 1024px) {
+    .hero span:nth-child(1),
+    .hero span:nth-child(2) {
+        font-size: 36px;
+    }
+    .footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-button {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+    .first {
+        flex-direction: column;
+        text-align: center;
+    }
+    .secimg video {
+        position: relative;
+        width: 100%;
+        top: 0;
+        left: 0;
+    }
+    .hero-button {
+        flex-direction: column;
+        width: 100%;
+    }
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero span:nth-child(1),
+    .hero span:nth-child(2) {
+        font-size: 24px;
+    }
+    .hero span:nth-child(3),
+    .hero span:nth-child(4) {
+        font-size: 14px;
+    }
+    .red2 {
+        padding: 12px 20px;
+        font-size: 16px;
+    }
+    .faqbox {
+        font-size: 16px;
+    }
+}

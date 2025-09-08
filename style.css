@@ -1,0 +1,542 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(asset/img/bg/bg.jpg);
+    height: 70vh;
+    background-position: center center;
+    position: relative;
+    background-repeat: no-repeat;
+    width: 100%;
+    background-size: cover;
+
+
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    opacity: 0.64;
+    background-color: black;
+    position: absolute;
+    top: 0;
+
+}
+
+nav {
+    display: flex;
+    max-width: 60vw;
+    align-items: center;
+    margin: auto;
+    height: 70px;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+
+nav img {
+    width: 170px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+    /* background-color: blueviolet; */
+
+}
+
+.hero {
+    height: calc(100% - 110px);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 23px;
+    padding: 0 30px;
+
+
+}
+
+.hero> :first-child {
+    font-weight: 900;
+    font-size: 64px;
+
+}
+
+.hero>:nth-child(2) {
+    font-weight: 900;
+    font-size: 64px;
+
+}
+
+.hero> :nth-child(3) {
+    font-weight: 700;
+    font-size: 20px;
+    /* line-height: 4; */
+
+}
+
+.hero> :nth-child(4) {
+    font-size: 16px;
+    font-weight: 400;
+    /* line-height: 3; */
+}
+
+.separation {
+    display: block;
+    height: 7px;
+    background-color: rgb(46, 44, 44);
+    position: relative;
+    z-index: 20;
+}
+
+.nav-button {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-button {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.red {
+    background-color: red;
+    color: white;
+
+}
+
+.red:hover {
+    background-color: rgb(146, 5, 5);
+}
+
+.red1 {
+    font-size: 19px;
+    font-weight: 600;
+    padding: 11px 32px;
+}
+
+.red2 {
+    padding: 15px 50px;
+    font-size: 30px;
+    font-weight: 400;
+    font-weight: 400;
+}
+
+.bt {
+    border-radius: 7px;
+}
+
+.main input {
+    color: white;
+    padding: 20px 239px 20px 17px;
+    font-size: 20px;
+    background-color: #0000007a;
+    /* border: 1px solid white ; */
+}
+
+.trans {
+    background-color: #2723237a;
+    border: 0.5px solid rgb(110, 107, 107);
+
+}
+.options{
+    z-index: 10;
+}
+
+.b1 {
+    padding: 8px 40px;
+    color: white;
+    font-size: 20px;
+
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+
+
+}
+
+.secimg img {
+    width: 60vh;
+    position: relative;
+    z-index: 10;
+}
+
+.secimg {
+    position: relative;
+
+}
+
+.secimg video {
+    position: absolute;
+    left: 85px;
+    bottom: 115px;
+    width: 498px;
+}
+
+section.first>div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+section.first>div :first-child {
+    font-size: 48px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+
+
+}
+
+section.first>div :nth-child(2) {
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+section.second>div :nth-child(2) {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+}
+
+section.second>div :nth-child(3) {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    line-height: 2;
+
+}
+
+/* .second {
+    display: flex;
+    justify-content: center;
+    color: white;
+    max-width: 70vw;
+    margin: auto;
+}
+
+section.second>div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section.second>div :nth-child(1) {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+}
+
+ */
+section.third>div :nth-child(2) {
+    font-size: 28px;
+}
+
+.faq h2 {
+    padding: 59px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 50px;
+    text-align: center;
+
+}
+
+/* .faqbox{
+    font-size: 44px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-color: gray;
+    width: 68vw;
+    margin: auto;
+    padding: 35;
+} */
+.faqbox {
+    transition: all 1s ease-out;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(46, 44, 44);
+    padding: 29px;
+    max-width: 60vw;
+    margin: 10px auto;
+    cursor: pointer;
+    color: white;
+}
+
+.faqbox:hover {
+    background-color: rgb(111, 106, 106);
+}
+
+.email>h3 {
+    font-size: 20px;
+    padding: 50px 0 15px 0;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+
+
+}
+
+.email-button {
+
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
+.email input {
+    color: white;
+    padding: 17px 335px 17px 30px;
+    font-size: 26px;
+    background-color: #2723237a;
+    /* border: 1px solid white ; */
+}
+footer{
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+  
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 0 0 47px 0;
+    
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+}
+.footer-item a{
+   
+    color: rgb(205, 195, 195);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    font-size: 20px;
+}
+.question{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 75px 0 60px 0;
+    color: rgb(192, 186, 186);
+} 
+.select-lang select{
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 300;
+}
+select-lang{
+    padding: 20px 20px;
+}
+/* =====================
+/* MOBILE RESPONSIVENESS */
+/* ===================== */
+
+/* For tablets and below (max-width: 1024px) */
+/* @media (max-width: 1024px) {
+    nav {
+        max-width: 90vw;
+        padding: 10px;
+    }
+
+    .hero> :first-child,
+    .hero>:nth-child(2) {
+        font-size: 48px;
+        text-align: center;
+    }
+
+    .hero>:nth-child(3) {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .hero>:nth-child(4) {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .main input {
+        width: 100%;
+        padding: 15px;
+        font-size: 18px;
+    }
+
+    .email input {
+        width: 100%;
+        padding: 15px;
+        font-size: 20px;
+    }
+
+    .secimg img {
+        width: 45vh;
+    }
+
+    .secimg video {
+        width: 300px;
+        left: 50px;
+        bottom: 80px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
+
+/* For mobile phones (max-width: 768px) */
+/* @media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        gap: 15px;
+    }
+
+    nav img {
+        width: 140px;
+    }
+
+    .nav-button {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .hero> :first-child,
+    .hero>:nth-child(2) {
+        font-size: 32px;
+    }
+
+    .hero>:nth-child(3) {
+        font-size: 16px;
+    }
+
+    .hero>:nth-child(4) {
+        font-size: 14px;
+    }
+
+    .hero-button {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main input {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .email input {
+        font-size: 18px;
+        padding: 12px;
+    }
+
+    .first {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .secimg img {
+        width: 80%;
+        margin: auto;
+    }
+
+    .secimg video {
+        position: relative;
+        left: 0;
+        bottom: 0;
+        width: 90%;
+    }
+
+    .faqbox {
+        font-size: 20px;
+        padding: 20px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-item {
+        margin-bottom: 15px;
+    }
+} */
+
+/* For very small screens (max-width: 480px) */
+/* @media (max-width: 480px) {
+    nav img {
+        width: 120px;
+    }
+
+    .hero> :first-child,
+    .hero>:nth-child(2) {
+        font-size: 24px;
+    }
+
+    .hero>:nth-child(3),
+    .hero>:nth-child(4) {
+        font-size: 14px;
+    }
+
+    .red2 {
+        padding: 12px 20px;
+        font-size: 18px;
+    }
+
+    .faq h2 {
+        font-size: 28px;
+        padding: 30px 0;
+    }
+
+    .faqbox {
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    .email input {
+        font-size: 16px;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .select-lang select {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .footer a {
+        font-size: 16px;
+    } 
+}  */
